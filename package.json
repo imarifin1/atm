@@ -1,0 +1,15 @@
+{
+  "name": "atm",
+  "version": "1.0.0",
+  "description": "atm machine - white belt exercise",
+  "license": "ISC",
+  "author": "Arifin",
+  "type": "commonjs",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "inquirer": "^8.2.7"
+  }
+}
